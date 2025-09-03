@@ -27,13 +27,20 @@ actodo/
 │── README.md
 
 ## Install dependencies
+```bash
 npm install
+```
 
 ## Run the development server
+```bash
 npm start
+```
 
 ## Build for production
+```bash
 npm run build
+```
+
 
 ## 🌟 Features
 ➕ Add new tasks
