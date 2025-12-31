@@ -1,20 +1,20 @@
-# 📝 Actodo – React To-Do App
+# Actodo – React To-Do App
 
 A simple and efficient **To-Do List application** built with **React.js** and **Tailwind CSS**.  
 The app allows you to add, manage, and track your daily tasks with a clean and responsive UI.
 
 ---
 
-## 🚀 Tech Stack
+## Tech Stack
 
-- ⚛️ **React.js** – Component-based frontend library  
-- 🎨 **Tailwind CSS** – Styling framework for modern UI  
-- 🖌️ **HTML & CSS** – Structure and base styling  
-- 🔧 **JavaScript (ES6+)** – App functionality  
+- **React.js** – Component-based frontend library  
+- **Tailwind CSS** – Styling framework for modern UI  
+- **HTML & CSS** – Structure and base styling  
+- **JavaScript (ES6+)** – App functionality  
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 actodo/
 │── public/ # Static assets
@@ -42,12 +42,12 @@ npm run build
 ```
 
 
-## 🌟 Features
-➕ Add new tasks
-✔️ Mark tasks as complete
-❌ Delete tasks
-📱 Responsive design with Tailwind
-⚡ Fast and lightweight
+## Features
+ Add new tasks
+ Mark tasks as complete
+ Delete tasks
+ Responsive design with Tailwind
+ Fast and lightweight
 
 ## Contributing
 Contributions, issues, and feature requests are welcome!
